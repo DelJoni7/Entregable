@@ -1,0 +1,8 @@
+div{
+    width: 400px;
+    height: 200px;
+    border-radius: 20px;
+}
+.degradado5{
+    background: linear-gradient(90deg,rgba(140, 54, 108, 1) 0%, rgba(111, 100, 231, 1) 50%);
+}
